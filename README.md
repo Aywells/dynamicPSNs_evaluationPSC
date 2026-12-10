@@ -1,6 +1,6 @@
 # Data and code from "*Traditional* machine learning vs. *deep* learning from dynamic graph representations of proteins’ 3D folds in the task of protein structure classification"
 
-> [!WARNING]
+> [!IMPORTANT UPDATE]
 > **Note that we have realized in December of 2026 that the code for the graph-based deep learning (GCN) method variants that we posted is not the latest version that we actually used to produce the results in the paper. Unfortunately, it seems that we have lost the latest version of the GCN code and cannot recover it. We are in the process of reimplementing the GCN method variants, and we will ensure to run the new code on the data from the paper to ensure reproducibility of the results reported in the paper (and update any potential results if needed; because the GCN method variants are the worst-performing of all considered dynamic PSN methods in our paper, even if some results might change, we do not expect any change in the reported trends/findings/conclusions). We will post the new (correct) GCN code as soon as we have reimplemented it and have ensured that the new code can reproduce the results reported in the paper.**
 
 ---
