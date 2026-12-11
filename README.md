@@ -37,7 +37,7 @@ This repository describes the 72 datasets and contains the code used to run the 
 
 #### `code/GCN/`
 
-   This directory contains the code for the three considered GCN variants. We discuss the GCN code in more detail in [III.b. GCN variants](#b-gcn-variants),.
+   This directory contains the (obsolete/incorrect, per the above warning) code for the three considered GCN variants. We discuss the GCN code in more detail in [III.b. GCN variants](#b-gcn-variants),.
 
 ---
 
@@ -321,7 +321,7 @@ While the misclassification rate tells us how often the method is wrong overall,
 
 ### &emsp;&emsp;&emsp;b. GCN variants
 
-The user can find the code for all GCMN variants in `code/GCN/`.
+The user can find the  (obsolete/incorrect, per the above warning) code for all GCMN variants in `code/GCN/`.
 
 
 #### Method variant code
