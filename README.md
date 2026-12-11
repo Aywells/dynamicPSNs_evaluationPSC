@@ -33,11 +33,11 @@ This repository describes the 72 datasets and contains the code used to run the 
 
 #### `code/CNN_LSTM/`
 
-   This directory contains the code for the four considered CNN+LSTM variants. We discuss the CNN+LSTM code in more detail in [III.a. CNN+LSTM variants](#a-cnnlstm-variants),.
+   This directory contains the code for the four considered CNN+LSTM variants. We discuss the CNN+LSTM code in more detail in [III.a. CNN+LSTM variants](#a-cnnlstm-variants).
 
 #### `code/GCN/`
 
-   This directory contains the (obsolete/incorrect, per the above warning) code for the three considered GCN variants. We discuss the GCN code in more detail in [III.b. GCN variants](#b-gcn-variants),.
+   This directory contains the (obsolete/incorrect, per the above warning) code for the three considered GCN variants. We discuss the GCN code in more detail in [III.b. GCN variants](#b-gcn-variants).
 
 ---
 
