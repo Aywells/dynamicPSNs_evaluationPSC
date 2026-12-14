@@ -5,7 +5,7 @@
 
 ---
 
-This repository describes the 72 datasets and contains the code used to run the regular deep learning (CNN+LSTM) and graph-based deep learning (GCN) method variants from our paper, "Traditional machine learning vs. deep learning from dynamic graph representations of proteins’ 3D folds in the task of protein structure classification", A. Wells, F. A. Gatsi, A. Striegel, and T. Milenković (2026), under review, 2026. Also available on arXiv.org: arXiv:2605.29228v2, 2026.
+This repository describes the 72 datasets and contains the code used to run the regular deep learning (CNN+LSTM) and graph-based deep learning (GCN) method variants from our paper, "Traditional machine learning vs. deep learning from dynamic graph representations of proteins’ 3D folds in the task of protein structure classification", A. Wells, F. A. Gatsi, A. Striegel, and T. Milenković (2026), under review, 2026. Also available on arXiv.org: [arXiv:2605.29228v2](https://arxiv.org), 2026.
 
 # Directories in the repository
 
@@ -321,7 +321,7 @@ While the misclassification rate tells us how often the method is wrong overall,
 
 ### &emsp;&emsp;&emsp;b. GCN variants
 
-The user can find the  (obsolete/incorrect, per the above warning) code for all GCMN variants in `code/GCN/`.
+The user can find the  (obsolete/incorrect, per the above warning) code for all GCN variants in `code/GCN/`.
 
 
 #### Method variant code
